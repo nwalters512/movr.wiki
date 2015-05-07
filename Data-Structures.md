@@ -22,7 +22,7 @@ Students are users with the following additional fields:
 + `studentId`: the school-assigned ID number for this student.
 + `seminarLocation`: the ID of the location that corresponds to the student's seminar room.
 
-All students are assigned a role of 'student' with the [meteor-roles](https://github.com/alanning/meteor-roles) package.
+All students are assigned a role of `student` with the [meteor-roles](https://github.com/alanning/meteor-roles) package.
 
 ### Teacher
 
@@ -30,20 +30,20 @@ Teachers are users with the following additional fields:
 
 + `seminarLocation`: the ID of the location where this teacher is during seminar.
 
-All teachers are assigned a role of 'teacher' with the [meteor-roles](https://github.com/alanning/meteor-roles) package.
+All teachers are assigned a role of `teacher` with the [meteor-roles](https://github.com/alanning/meteor-roles) package.
 
 ### Administrator
 
 Administrators currently have no special fields.
 
-All administrators are assigned a role of 'admin' with the [meteor-roles](https://github.com/alanning/meteor-roles) package.
+All administrators are assigned a role of `admin` with the [meteor-roles](https://github.com/alanning/meteor-roles) package.
 
 ## Passes
 
 Passes represent the intent to move to a certain location during seminar. 
 
 + `passDate`: the date that this pass is for. Note that this is distinct from 'createdDate'.
-+ `createdDate`: the date that this pass was created. Note that this is distinct from 'passDate'.
++ `createdDate`: the date that this pass was created. Note that this is distinct from `passDate`.
 + `approved`: If this pass requires approval by someone at the destination, this will initially be `false` but will be set to `true` when the pass is approved.
 + `destination`: the ID of the location that this pass is to.
 + `owner`: the student ID of the student who owns this pass. Note that passes must belong to students; they cannot be "owned" by teachers or administrators.
